@@ -1,0 +1,48 @@
+{
+    "name": "nikhilakhiyaniya/laravel-csv-streamer",
+    "description": "Constant-memory Generator-based CSV streaming reader and formula-safe writer for Laravel.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "csv",
+        "streaming",
+        "export",
+        "generator",
+        "performance"
+    ],
+    "authors": [
+        {
+            "name": "Nikhil Akhiyaniya",
+            "email": "nikhilakhiyaniya@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "NikhilAkhiyaniya\\CsvStreamer\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NikhilAkhiyaniya\\CsvStreamer\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NikhilAkhiyaniya\\CsvStreamer\\CsvStreamerServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
